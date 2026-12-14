@@ -93,9 +93,3 @@ Les points ci-dessous ne sont **pas confirmés** : ils seront testés avant de c
 - L'app RayNeo AI expose-t-elle un raccourci ou un Intent pour lancer l'enregistrement ?
 - Les notifications Android sont-elles bien relayées sur le verre, et avec quelle mise en forme ?
 - Une bague HID déclenche-t-elle des actions parasites (volume, lecture média) sur le téléphone ?
-
-## À propos
-
-Projet personnel de **Killian Moreau**, assistant coordinateur IT en alternance, en Mastère Management et Conseil en SI à l'ESGI.
-Conception et code réalisés avec l'aide de l'IA (Claude).
-Portfolio : https://killian-moreau.vercel.app
