@@ -51,7 +51,15 @@ flowchart LR
 
 Détails dans [docs/architecture.md](docs/architecture.md).
 
-## 5. Fonctions visées
+## 5. Maquettes
+
+| | |
+|---|---|
+| ![REC ON](docs/maquettes/7-bague-rec-on.png) | ![Repos](docs/maquettes/1-repos.png) |
+
+Toutes les maquettes (muscu et bague) : [docs/maquettes](docs/maquettes/).
+
+## 6. Fonctions visées
 
 **Avec la bague**
 - 3 tapotements → enregistrement audio sur les lunettes, confirmation `REC ON`
@@ -64,20 +72,20 @@ Détails dans [docs/architecture.md](docs/architecture.md).
 - **Prochain RER** : se lance tout seul quand je quitte la maison ou le travail, avec le temps de trajet, et pas le week-end
 - Hydratation, bilan du soir, « quelle est cette musique ? »
 
-## 6. Suivi
+## 7. Suivi
 
 Feuille de route complète : [ROADMAP.md](ROADMAP.md).
 
 - [x] Problème posé, contraintes listées
 - [x] Architecture « téléphone pont » retenue
-- [x] Widgets choisis et maquettés
+- [x] Widgets choisis et maquettés ([maquettes](docs/maquettes/))
 - [ ] Acheter une bague HID de test
 - [ ] App Android : détection du triple tapotement
 - [ ] Pont vers RayNeo AI : lancer l'enregistrement
 - [ ] Retour `REC ON` sur le verre
 - [ ] Premier widget (muscu)
 
-## 7. Points encore à vérifier
+## 8. Points encore à vérifier
 
 Les points ci-dessous ne sont **pas confirmés** : ils seront testés avant de coder dessus.
 
